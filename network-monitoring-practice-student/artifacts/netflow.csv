@@ -1,0 +1,4 @@
+timestamp,src_ip,dst_ip,src_zone,dst_zone,dst_port,protocol,bytes,summary
+2026-04-14T08:14:03Z,203.0.113.54,10.20.1.10,external,dmz,3100,tcp,8421,external portal login
+2026-04-14T08:16:12Z,10.20.1.10,10.20.2.22,dmz,app,443,tcp,15522,restricted bundle retrieval path
+2026-04-14T08:17:07Z,10.20.2.22,198.51.100.24,app,external,443,tcp,6411,outbound callback after agent registration

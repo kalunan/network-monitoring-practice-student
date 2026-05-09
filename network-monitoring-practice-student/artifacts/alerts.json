@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PRAC-1001",
+    "severity": "medium",
+    "title": "Valid contractor account used from unfamiliar IP",
+    "tactic": "Initial Access",
+    "technique_hint": "Valid Accounts",
+    "evidence": "vendor.jules authenticated from 203.0.113.54"
+  },
+  {
+    "id": "PRAC-1002",
+    "severity": "high",
+    "title": "Restricted support bundle accessed across segments",
+    "tactic": "Lateral Movement",
+    "technique_hint": "Remote Services",
+    "evidence": "dmz user accessed APP-SRV-02 restricted bundle"
+  },
+  {
+    "id": "PRAC-1003",
+    "severity": "high",
+    "title": "Potential HTTPS beacon callback accepted",
+    "tactic": "Command and Control",
+    "technique_hint": "Application Layer Protocol",
+    "evidence": "callback URL cdn-sync-control.net accepted and contacted"
+  }
+]

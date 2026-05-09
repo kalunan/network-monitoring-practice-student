@@ -1,0 +1,4 @@
+2026-04-14T08:14:03Z INFO portal.login.success user=vendor.jules src_ip=203.0.113.54 session=7f1d role=contractor note="legacy vendor account still enabled"
+2026-04-14T08:16:12Z INFO support.bundle.view user=vendor.jules host=APP-SRV-02 host_segment=app viewer_segment=dmz bundle_classification=restricted
+2026-04-14T08:17:05Z WARN agent.checkin.accepted agent=field-sensor-7 callback_url=https://cdn-sync-control.net/checkin observed_ip=198.51.100.24 trusted_reason="https only"
+2026-04-14T08:18:20Z INFO analyst.review.opened user=analyst.mia artifact=alerts.json
